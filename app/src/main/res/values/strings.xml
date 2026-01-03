@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">WorkoutBuilder</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="categories_array">
+        <item>Arms</item>
+        <item>Shoulders and Back</item>
+        <item>Abs</item>
+        <item>Legs</item>
+        <item>Chest</item>
+    </string-array>
+
+</resources>

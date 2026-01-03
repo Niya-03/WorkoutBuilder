@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/titleFragment">
+
+    <fragment
+        android:id="@+id/titleFragment"
+        android:name="com.example.workoutbuilder.TitleFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_title" >
+        <action
+            android:id="@+id/action_titleFragment_to_addExerciseFragment"
+            app:destination="@id/addExerciseFragment" />
+        <action
+            android:id="@+id/action_titleFragment_to_addWorkoutFragment"
+            app:destination="@id/addWorkoutFragment" />
+        <action
+            android:id="@+id/action_titleFragment_to_doWorkoutFragment"
+            app:destination="@id/doWorkoutFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addExerciseFragment"
+        android:name="com.example.workoutbuilder.addExerciseFragment"
+        android:label="Add Exercise"
+        tools:layout="@layout/fragment_add_exercise" >
+        <action
+            android:id="@+id/action_addExerciseFragment_to_deleteExercisesFragment"
+            app:destination="@id/deleteExercisesFragment"
+            app:popUpTo="@id/addExerciseFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+    <fragment
+        android:id="@+id/addWorkoutFragment"
+        android:name="com.example.workoutbuilder.addWorkoutFragment"
+        android:label="Add Workout"
+        tools:layout="@layout/fragment_add_workout" />
+    <fragment
+        android:id="@+id/doWorkoutFragment"
+        android:name="com.example.workoutbuilder.doWorkoutFragment"
+        android:label="Do workout"
+        tools:layout="@layout/fragment_do_workout" >
+        <action
+            android:id="@+id/action_doWorkoutFragment_to_detailsFragment"
+            app:destination="@id/detailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.example.workoutbuilder.DetailsFragment"
+        android:label="Workout details"
+        tools:layout="@layout/fragment_details" >
+        <argument
+            android:name="workoutId"
+            app:argType="integer" />
+        <argument
+            android:name="workoutName"
+            app:argType="string" />
+        <argument
+            android:name="workoutSets"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/deleteExercisesFragment"
+        android:name="com.example.workoutbuilder.deleteExercisesFragment"
+        android:label="Delete exercises"
+        tools:layout="@layout/fragment_delete_exercises" />
+</navigation>
